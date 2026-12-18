@@ -6,7 +6,7 @@
 ![Errors](https://img.shields.io/badge/errors-0-brightgreen)
 ![Observers](https://img.shields.io/badge/observers-1-red)
 
-你好，欢迎参加本次人格测试。
+你好，欢迎参加本次人格测试。https://karlzhang97.github.io/just-an-mbti-test/
 
 这是一项简单、免费、完全正常的人格测试。
 
